@@ -1,0 +1,64 @@
+{
+  "instance_id": 11,
+  "city": "moscow_area",
+  "cities": [
+    "moscow",
+    "tula",
+    "vladimir",
+    "ryazan"
+  ],
+  "city_center": [
+    55.7558,
+    37.6173
+  ],
+  "multicity": true,
+  "intercity_km": {
+    "moscow-tula": 180,
+    "moscow-vladimir": 190,
+    "moscow-ryazan": 200,
+    "tula-vladimir": 300,
+    "tula-ryazan": 280,
+    "vladimir-ryazan": 250
+  },
+  "seed": 1011,
+  "profile": {
+    "name": "intercity_tight",
+    "n_clusters": 4,
+    "intra_ratio_target": 0.4,
+    "intra_ratio_actual": 0.4,
+    "tw": {
+      "pickup_window_min_s": 2700,
+      "pickup_window_max_s": 5400,
+      "delivery_gap_min_s": 300,
+      "delivery_gap_max_s": 1200,
+      "delivery_window_min_s": 2700,
+      "delivery_window_max_s": 7200,
+      "jitter_s": 1200
+    },
+    "demand": {
+      "choices": [
+        1,
+        2,
+        3
+      ],
+      "probs": [
+        0.5,
+        0.35,
+        0.15
+      ]
+    },
+    "n_vehicles": 250,
+    "capacity": 40
+  },
+  "n_service_vertices": 1000,
+  "n_pairs": 500,
+  "horizon_s": 86400,
+  "avg_speed_kmph": 25.0,
+  "intercity_speed_kmph": 70.0,
+  "sanity": {
+    "n_pairs": 500,
+    "n_feasible": 500,
+    "n_errors": 0,
+    "sample_errors": []
+  }
+}

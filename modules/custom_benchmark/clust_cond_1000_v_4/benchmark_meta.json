@@ -1,0 +1,238 @@
+{
+  "benchmark": "clust_cond_1000_v_3",
+  "description": "PDPTW benchmark v3: tight TW + intercity profiles targeting sparse condition graphs",
+  "total_instances": 20,
+  "n_service_vertices": 1000,
+  "n_pairs": 500,
+  "horizon_s": 86400,
+  "avg_speed_kmph": 25.0,
+  "intercity_speed_kmph": 70.0,
+  "profiles": [
+    {
+      "name": "rush_hour_tight",
+      "multicity": false,
+      "intra_ratio": 0.8,
+      "capacity": 40,
+      "n_vehicles": 250
+    },
+    {
+      "name": "intercity",
+      "multicity": true,
+      "intra_ratio": 0.25,
+      "capacity": 40,
+      "n_vehicles": 200
+    },
+    {
+      "name": "intercity_tight",
+      "multicity": true,
+      "intra_ratio": 0.4,
+      "capacity": 40,
+      "n_vehicles": 250
+    }
+  ],
+  "cities": [
+    {
+      "name": "moscow",
+      "center": [
+        55.7558,
+        37.6173
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "saint_petersburg",
+      "center": [
+        59.9343,
+        30.3351
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "novosibirsk",
+      "center": [
+        54.9885,
+        82.9207
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "ekaterinburg",
+      "center": [
+        56.8389,
+        60.6057
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "kazan",
+      "center": [
+        55.7887,
+        49.1221
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "nizhny_novgorod",
+      "center": [
+        56.3269,
+        44.0059
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "rostov_on_don",
+      "center": [
+        47.2357,
+        39.7015
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "ufa",
+      "center": [
+        54.7388,
+        55.9721
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "krasnoyarsk",
+      "center": [
+        56.0153,
+        92.8932
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "volgograd",
+      "center": [
+        48.708,
+        44.5133
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "tula",
+      "center": [
+        54.1961,
+        37.6182
+      ],
+      "dist_m": 12000
+    },
+    {
+      "name": "vladimir",
+      "center": [
+        56.1294,
+        40.4066
+      ],
+      "dist_m": 12000
+    },
+    {
+      "name": "ryazan",
+      "center": [
+        54.6269,
+        39.6916
+      ],
+      "dist_m": 12000
+    },
+    {
+      "name": "cheboksary",
+      "center": [
+        56.1322,
+        47.2519
+      ],
+      "dist_m": 12000
+    },
+    {
+      "name": "chelyabinsk",
+      "center": [
+        55.1644,
+        61.4368
+      ],
+      "dist_m": 15000
+    },
+    {
+      "name": "krasnodar",
+      "center": [
+        45.0355,
+        38.9753
+      ],
+      "dist_m": 15000
+    },
+    {
+      "name": "novorossiysk",
+      "center": [
+        44.7177,
+        37.7715
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "veliky_novgorod",
+      "center": [
+        58.5228,
+        31.2698
+      ],
+      "dist_m": 18000
+    },
+    {
+      "name": "pskov",
+      "center": [
+        57.8195,
+        28.3315
+      ],
+      "dist_m": 18000
+    }
+  ],
+  "city_groups": [
+    {
+      "name": "moscow_area",
+      "cities": [
+        "moscow",
+        "tula",
+        "vladimir",
+        "ryazan"
+      ]
+    },
+    {
+      "name": "volga",
+      "cities": [
+        "nizhny_novgorod",
+        "cheboksary",
+        "kazan"
+      ]
+    },
+    {
+      "name": "ural",
+      "cities": [
+        "ekaterinburg",
+        "chelyabinsk",
+        "ufa"
+      ]
+    },
+    {
+      "name": "south",
+      "cities": [
+        "rostov_on_don",
+        "krasnodar",
+        "novorossiysk"
+      ]
+    },
+    {
+      "name": "northwest",
+      "cities": [
+        "saint_petersburg",
+        "veliky_novgorod",
+        "pskov"
+      ]
+    }
+  ],
+  "files_per_instance": [
+    "instance.txt              Li&Lim PDPTW (tab-sep)",
+    "distances_m.npy           1001x1001 float32, road metres",
+    "durations_s.npy           1001x1001 int32, seconds",
+    "node_table.csv            lat/lon/cluster/TW/demand/role",
+    "preview_clusters_map.html open in browser",
+    "meta.json                 all params + sanity"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "instance_id": 2,
+  "city": "novosibirsk",
+  "city_center": [
+    54.9885,
+    82.9207
+  ],
+  "seed": 1002,
+  "profile": {
+    "name": "rush_hour_tight",
+    "n_clusters": 10,
+    "intra_ratio_target": 0.8,
+    "intra_ratio_actual": 0.804,
+    "tw_type": "see tw dict",
+    "tw": {
+      "pickup_window_min_s": 1800,
+      "pickup_window_max_s": 3600,
+      "delivery_gap_min_s": 300,
+      "delivery_gap_max_s": 900,
+      "delivery_window_min_s": 1800,
+      "delivery_window_max_s": 4500,
+      "jitter_s": 900
+    },
+    "demand": {
+      "choices": [
+        1,
+        2,
+        3
+      ],
+      "probs": [
+        0.5,
+        0.35,
+        0.15
+      ]
+    },
+    "n_vehicles": 250,
+    "capacity": 40
+  },
+  "n_service_vertices": 1000,
+  "n_pairs": 500,
+  "horizon_s": 86400,
+  "avg_speed_kmph": 25.0,
+  "distance_units": "meters",
+  "time_units": "seconds",
+  "matrix_indexing": "row/col 0=depot, k=service_vertex_id k",
+  "files": {
+    "instance_txt": "instance.txt",
+    "dist_m": "distances_m.npy  1001x1001 float32 road metres",
+    "dur_s": "durations_s.npy  1001x1001 int32 seconds",
+    "node_table": "node_table.csv",
+    "preview": "preview_clusters_map.html"
+  },
+  "sanity": {
+    "n_pairs": 500,
+    "n_feasible": 500,
+    "n_errors": 0,
+    "sample_errors": []
+  }
+}

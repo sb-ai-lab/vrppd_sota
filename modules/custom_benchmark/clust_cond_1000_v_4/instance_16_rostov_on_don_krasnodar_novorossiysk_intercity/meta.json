@@ -1,0 +1,60 @@
+{
+  "instance_id": 16,
+  "city": "south",
+  "cities": [
+    "rostov_on_don",
+    "krasnodar",
+    "novorossiysk"
+  ],
+  "city_center": [
+    47.2357,
+    39.7015
+  ],
+  "multicity": true,
+  "intercity_km": {
+    "rostov_on_don-krasnodar": 270,
+    "rostov_on_don-novorossiysk": 380,
+    "krasnodar-novorossiysk": 140
+  },
+  "seed": 1016,
+  "profile": {
+    "name": "intercity",
+    "n_clusters": 3,
+    "intra_ratio_target": 0.25,
+    "intra_ratio_actual": 0.254,
+    "tw": {
+      "pickup_window_min_s": 7200,
+      "pickup_window_max_s": 10800,
+      "delivery_gap_min_s": 600,
+      "delivery_gap_max_s": 1800,
+      "delivery_window_min_s": 7200,
+      "delivery_window_max_s": 14400,
+      "jitter_s": 2700
+    },
+    "demand": {
+      "choices": [
+        1,
+        2,
+        3
+      ],
+      "probs": [
+        0.5,
+        0.35,
+        0.15
+      ]
+    },
+    "n_vehicles": 200,
+    "capacity": 40
+  },
+  "n_service_vertices": 1000,
+  "n_pairs": 500,
+  "horizon_s": 86400,
+  "avg_speed_kmph": 25.0,
+  "intercity_speed_kmph": 70.0,
+  "sanity": {
+    "n_pairs": 500,
+    "n_feasible": 500,
+    "n_errors": 0,
+    "sample_errors": []
+  }
+}
